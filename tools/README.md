@@ -1,4 +1,28 @@
-# tools/ — hero banner rebuild
+# Profile maintenance
+
+Edit the project descriptions directly in [README.md](../README.md). The daily
+workflow refreshes five release links with [gen_body.py](../gen_body.py).
+Run `python gen_body.py --check` for offline validation, or `python gen_body.py`
+with an authenticated GitHub CLI to refresh them. Keep one inline version link
+per entry in `PROJECTS`. A failed lookup leaves all existing links intact.
+
+## Passage
+
+The profile loop and still come from the [player](https://t8.dev/passage/).
+They only need rebuilding when the art changes. Put the player's
+[cloud.js](https://t8.dev/passage/cloud.js) and [forms.bin](https://t8.dev/passage/forms.bin)
+in a directory together, or point at the site's local `public/passage`.
+Use the same Pillow and Playwright environment as the banner.
+
+```sh
+python tools/render_passage.py path/to/passage
+```
+
+The exporter renders 60 frames over four seconds with Chromium and WebGL 2.
+The first frame doubles as the still for readers who request reduced motion.
+Keep the [source credit](../assets/CREDITS.md) with both exports.
+
+## Hero banner rebuild
 
 `regen-hero.yml` runs these daily, right after `gen_hero.py` redraws the SVGs, to
 rebuild the **dark** hero `assets/hero-globe.webp`.

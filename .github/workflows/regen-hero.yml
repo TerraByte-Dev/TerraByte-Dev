@@ -11,8 +11,10 @@ on:
     - cron: "17 7 * * *"      # daily, ~07:17 UTC
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - gen_hero.py
+      - gen_body.py
       - assets/wordmarks.json
       - tools/**
       - .github/workflows/regen-hero.yml
@@ -40,7 +42,7 @@ jobs:
         run: |
           N=$(gh api graphql -f query='
             { user(login: "${{ github.repository_owner }}") {
-                repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
+                repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
                   nodes { stargazerCount } } } }' \
             --jq '[.data.user.repositories.nodes[].stargazerCount] | add // 0')
           echo "count=$N" >> "$GITHUB_OUTPUT"
@@ -48,6 +50,12 @@ jobs:
 
       - name: Redraw both realities (today's seed / uptime / rev / stars)
         run: python gen_hero.py --stars "${{ steps.stars.outputs.count }}"
+
+      - name: Refresh public release links
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python gen_body.py
 
       # The dark hero is a composited animation, so it must be rebuilt whenever the
       # SVG changes or it would freeze yesterday's DAY counter and star count.
@@ -75,13 +83,13 @@ jobs:
       - name: Commit if the system changed
         run: |
           DAY=$(date -u +%Y%m%d)
-          sed -i -E "s/hero-(online|blueprint)\.svg\?v=[0-9A-Za-z]+/hero-\1.svg?v=$DAY/g" README.md
-          sed -i -E "s/hero-globe\.webp\?v=[0-9A-Za-z]+/hero-globe.webp?v=$DAY/g" README.md
-          if [ -n "$(git status --porcelain)" ]; then
+          sed -i -E "s/hero-(online|blueprint)\.svg\?v=[0-9A-Za-z]+/hero-\1.svg?v=${DAY}b/g" README.md
+          sed -i -E "s/hero-globe\.webp\?v=[0-9A-Za-z]+/hero-globe.webp?v=${DAY}b/g" README.md
+          git add -- README.md assets/hero-online.svg assets/hero-blueprint.svg assets/hero-globe.webp
+          if ! git diff --cached --quiet; then
             git config user.name "terrabyte-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A
-            git commit -m "chore: self-rewrite hero $DAY [skip ci]"
+            git commit -m "chore: refresh profile $DAY [skip ci]"
             git push
             echo "hero redrawn for $DAY (banner: ${{ steps.banner.outcome }})"
           else
