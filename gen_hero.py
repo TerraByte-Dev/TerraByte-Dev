@@ -157,7 +157,7 @@ def build(mode, seed, uptime, date, featured, stars=None):
       <g class="wm-r" fill="#ff2e6a"><g transform="translate({ox-3},{by}) scale({S},-{S})">{terr['inner']}</g></g>
       <g transform="translate({ox},{by}) scale({S},-{S})" fill="{col}">{terr['inner']}</g></g>'''
         rule = f'<line class="rule" x1="{ox+12}" y1="{by+24}" x2="{ox+round(wm_w)-12}" y2="{by+24}" stroke="url(#rule)" stroke-width="2.5"{soft}/>'
-        tagline = f'<g{soft}><text x="{round(ox+wm_w/2)}" y="{by+58}" text-anchor="middle" fill="{ink}" font-size="21" letter-spacing="2">technologist &#183; builder &#183; jack of all trades</text></g>'
+        tagline = f'<g{soft}><text x="{round(ox+wm_w/2)}" y="{by+58}" text-anchor="middle" fill="{ink}" font-size="21" letter-spacing="2">AI systems &#183; real-time audio &#183; graphics</text></g>'
         extra = ""
     else:  # blueprint
         bg = f'''<rect width="{W}" height="{H}" fill="{p['bg']}"/>
@@ -169,7 +169,7 @@ def build(mode, seed, uptime, date, featured, stars=None):
         overlays = f'<rect x="6" y="6" width="{W-12}" height="{H-12}" fill="none" stroke="{col}" stroke-width="1.5"/><rect x="12" y="12" width="{W-24}" height="{H-24}" fill="none" stroke="{col}" stroke-width="0.6" stroke-opacity="0.5"/>'
         wm_block = f'<g transform="translate({ox},{by}) scale({S},-{S})" fill="none" stroke="{col}" stroke-width="3">{terr["inner"]}</g>'
         rule = f'<line class="march" x1="{ox+12}" y1="{by+24}" x2="{ox+round(wm_w)-12}" y2="{by+24}" stroke="{col}" stroke-width="1.4"/>'
-        tagline = f'<text x="{round(ox+wm_w/2)}" y="{by+58}" text-anchor="middle" fill="{ink}" font-size="18" letter-spacing="4">TECHNOLOGIST &#183; BUILDER &#183; JACK OF ALL TRADES</text>'
+        tagline = f'<text x="{round(ox+wm_w/2)}" y="{by+58}" text-anchor="middle" fill="{ink}" font-size="18" letter-spacing="4">AI SYSTEMS &#183; REAL-TIME AUDIO &#183; GRAPHICS</text>'
         # drafting annotations + title block
         tb_x, tb_y, tb_w, tb_h = W - 372, H - 92, 360, 80
         extra = f'''
@@ -190,7 +190,7 @@ def build(mode, seed, uptime, date, featured, stars=None):
       <text x="{tb_x+tb_w-108}" y="{tb_y+66}">DAY {uptime:04d}</text>
     </g>'''
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="ui-monospace,'IBM Plex Mono',SFMono-Regular,Menlo,Consolas,monospace" role="img" aria-label="TERRABYTE — technologist, builder, jack of all trades">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="ui-monospace,'IBM Plex Mono',SFMono-Regular,Menlo,Consolas,monospace" role="img" aria-label="TERRABYTE — AI systems, real-time audio, graphics">
   <defs>
     <style>{STYLE}</style>
     <filter id="bloom" x="-70%" y="-70%" width="240%" height="240%" color-interpolation-filters="sRGB">
