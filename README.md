@@ -3,9 +3,9 @@
 <p>
 <a href="https://t8.dev/">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-blueprint.svg?v=20261215b">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-online.svg?v=20261215b">
-    <img src="assets/hero-globe.webp?v=20261215b" width="100%" alt="TerraByte · AI systems, real-time audio and graphics">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-blueprint.svg?v=20261216b">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-online.svg?v=20261216b">
+    <img src="assets/hero-globe.webp?v=20261216b" width="100%" alt="TerraByte · AI systems, real-time audio and graphics">
   </picture>
 </a>
 </p>
@@ -47,7 +47,7 @@ I wanted to find a decision even when I couldn't remember which repo it came fro
 
 ### More work
 
-- **[TerraPlayer](https://github.com/TerraByte-Dev/TerraPlayer)** [`v2.7.0`](https://github.com/TerraByte-Dev/TerraPlayer/releases/tag/v2.7.0) picks a [visualizer](https://github.com/TerraByte-Dev/TerraPlayer/blob/main/VISUALIZER.md) for each track by analyzing the music offline.
+- **[TerraPlayer](https://github.com/TerraByte-Dev/TerraPlayer)** [`v2.8.0`](https://github.com/TerraByte-Dev/TerraPlayer/releases/tag/v2.8.0) picks a [visualizer](https://github.com/TerraByte-Dev/TerraPlayer/blob/main/VISUALIZER.md) for each track by analyzing the music offline.
 - **[SideMic](https://github.com/TerraByte-Dev/sidemic)** [`v0.1.0`](https://github.com/TerraByte-Dev/sidemic/releases/tag/v0.1.0) mixes your mic with an AI voice and turns it down as soon as you speak.
 - **[TapMap](https://github.com/TerraByte-Dev/tapmap)** maps an Android app and turns a route you pick into a Python script that checks every screen.
 - **[The Soft DSL](https://doi.org/10.5281/zenodo.23608371)** is my preprint on what happens when a language model interprets the instructions in files like `AGENTS.md`.
