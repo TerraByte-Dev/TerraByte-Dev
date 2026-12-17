@@ -50,6 +50,8 @@ I wanted to find a decision even when I couldn't remember which repo it came fro
 - **[TerraPlayer](https://github.com/TerraByte-Dev/TerraPlayer)** [`v2.8.0`](https://github.com/TerraByte-Dev/TerraPlayer/releases/tag/v2.8.0) picks a [visualizer](https://github.com/TerraByte-Dev/TerraPlayer/blob/main/VISUALIZER.md) for each track by analyzing the music offline.
 - **[SideMic](https://github.com/TerraByte-Dev/sidemic)** [`v0.1.0`](https://github.com/TerraByte-Dev/sidemic/releases/tag/v0.1.0) mixes your mic with an AI voice and turns it down as soon as you speak.
 - **[TapMap](https://github.com/TerraByte-Dev/tapmap)** maps an Android app and turns a route you pick into a Python script that checks every screen.
+- **[Velocireader](https://github.com/TerraByte-Dev/speedread)** is an offline RSVP speed reader for the web, your phone, Firefox and Chromium. It shows one word at a time.
+- **[Hold the Spin](https://github.com/TerraByte-Dev/hold-the-spin)** is a [wireframe that only turns one way](https://t8.dev/spin/) but seems to flip. The kit shows you how to recreate it with your own object.
 - **[The Soft DSL](https://doi.org/10.5281/zenodo.23608371)** is my preprint on what happens when a language model interprets the instructions in files like `AGENTS.md`.
 
 ---
