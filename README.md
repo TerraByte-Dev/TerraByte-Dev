@@ -13,7 +13,7 @@
 <h3 align="center">I build the systems that make AI agents useful,<br>and I open-source the tools I build them with.</h3>
 
 <p align="center">
-<a href="https://t8.dev/"><b>t8.dev</b></a> &nbsp;·&nbsp; <a href="https://t8.dev/lab/">Demos</a> &nbsp;·&nbsp; <a href="https://t8.dev/blog/">Writing</a> &nbsp;·&nbsp; <a href="https://terrabyte.page/">Work with me</a>
+<a href="https://t8.dev/"><b>t8.dev</b></a> &nbsp;·&nbsp; <a href="https://t8.dev/lab/">Demos</a> &nbsp;·&nbsp; <a href="https://t8.dev/blog/">Writing</a> &nbsp;·&nbsp; <a href="https://discord.gg/MXBYHMpWk8">Discord</a> &nbsp;·&nbsp; <a href="https://terrabyte.page/">Work with me</a>
 </p>
 
 I'm **Tate Wolfgramm**, founder of [TerraByte Solutions](https://terrabytesolutions.com/). I set up agent workspaces for people and teams: folders an agent can actually read, [MCP](https://t8.dev/guides/mcp-the-room-gets-a-door/) servers that enforce each user's existing database permissions, and the small tools that keep agents honest. After hours I write shaders and music software.
