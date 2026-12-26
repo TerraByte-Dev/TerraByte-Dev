@@ -3,9 +3,9 @@
 <p>
 <a href="https://t8.dev/">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-blueprint.svg?v=20261225b">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-online.svg?v=20261225b">
-    <img src="assets/hero-globe.webp?v=20261225b" width="100%" alt="TerraByte · AI systems, real-time audio and graphics">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-blueprint.svg?v=20261226b">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-online.svg?v=20261226b">
+    <img src="assets/hero-globe.webp?v=20261226b" width="100%" alt="TerraByte · AI systems, real-time audio and graphics">
   </picture>
 </a>
 </p>
